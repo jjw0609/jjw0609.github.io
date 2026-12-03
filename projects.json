@@ -197,6 +197,38 @@
         "github": ""
       },
       "featured": true
+    },
+    {
+      "id": "poke-radar",
+      "title": "포켓레이더 (poke-radar)",
+      "summary": "걷지 않아도 지도를 옮기며 포켓몬을 찾고 잡아 도감을 채우는 지도 기반 수집 웹 게임",
+      "description": [
+        "실내나 PC에서도 즐길 수 있는 실제 지도 기반 포켓몬 탐색·포획·수집 웹 게임입니다. 카카오 지도를 옮기며 레이더로 스캔하면 그 자리의 지형(물가·공원·산악·도심)과 시간대, 게임 속 날씨에 맞는 포켓몬이 나타나고, 타이밍 게이지 미니게임으로 잡아 PokéAPI 기반 1,025종 도감을 채워 나갑니다.",
+        "출현은 서버가 정한 위치에 일정 시간 존재했다가 사라지는 공유 세계로 설계했고, 카카오 로컬 API로 주변 장소를 분석해 지형을 판정합니다. 판정 기준을 실측으로 조정해 정확도를 52%에서 82%로 끌어올렸습니다. 날씨와 오늘의 핫스팟은 비공개 시드로 계산해 미리 예측할 수 없게 했습니다.",
+        "일일·주간 미션, 트레이너 레벨과 상점 잠금, 연속 접속 보급, 전국 17개 시·도 수집판과 업적으로 재방문을 유도하고, 경제 시뮬레이션으로 코인·볼 수지를 맞췄습니다. 프론트엔드는 Vite·Vanilla JS·Tailwind CSS, 백엔드는 FastAPI·SQLAlchemy·Alembic·PostgreSQL로 구성해 Docker Compose로 Synology NAS에 배포하며, 배포 전 DB 자동 백업과 실제 사이트 E2E 점검까지 갖췄습니다. 광고·결제 없는 비상업적 팬 프로젝트입니다."
+      ],
+      "tags": ["FastAPI", "Vanilla JS", "PostgreSQL", "Kakao Map", "Docker"],
+      "techStack": {
+        "frontend": ["Vanilla JS", "Vite", "Tailwind CSS", "Kakao Maps API"],
+        "backend": ["FastAPI", "Python", "SQLAlchemy", "Alembic"],
+        "database": ["PostgreSQL"],
+        "infra": ["Docker", "Synology NAS", "Nginx", "Playwright"]
+      },
+      "features": [
+        "지도 레이더 스캔과 지형·시간대·날씨별 포켓몬 출현",
+        "타이밍 게이지 포획 미니게임, 볼 3종·열매, 전설 등장 연출",
+        "PokéAPI 1,025종 도감, 이로치·개체값·지오태그 기록",
+        "오늘의 핫스팟, 날씨 한정·명소 고유 포켓몬, 출현 힌트",
+        "일일·주간 미션, 트레이너 레벨, 전국 17개 시·도 수집판·업적",
+        "게스트로 바로 시작, 가입 시 다른 기기에서 이어하기"
+      ],
+      "thumbnail": "",
+      "screenshots": [],
+      "links": {
+        "demo": "https://poke-radar.jjwoong.me",
+        "github": ""
+      },
+      "featured": true
     }
   ]
 }
